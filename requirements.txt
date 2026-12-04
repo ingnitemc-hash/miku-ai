@@ -1,7 +1,8 @@
-discord.py
-logging
+py-cord[voice]
 openai
 pymongo
 groq
-py-cord
 requests
+
+# a mongo db database called "Mikadb" and a collection inside it called "userdata"
+# set DISCORD_TOKEN and GROQ_API_KEY in the environment before running
