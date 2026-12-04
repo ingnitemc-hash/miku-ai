@@ -9,7 +9,8 @@ WORKDIR /miku-ai
 RUN git clone https://github.com/ingnitemc-hash/miku-ai.git . && \
     pip install --no-cache-dir -r requirements.txt
 
-ENV DISCORD_BOT_TOKEN=""
+ENV DISCORD_TOKEN=""
 ENV GROQ_API_KEY=""
+ENV GROQ_MODEL="llama-3.1-8b-instant"
 
 CMD ["python", "main.py"]
